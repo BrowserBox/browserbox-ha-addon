@@ -1,0 +1,42 @@
+name: BrowserBox
+version: "21.1.2"
+slug: browserbox
+description: Self-hosted BrowserBox using your own license.
+url: https://github.com/BrowserBox/browserbox-ha-addon
+arch:
+  - amd64
+  - aarch64
+image: ghcr.io/browserbox/browserbox
+stage: experimental
+boot: manual
+legacy: true
+init: false
+timeout: 300
+options:
+  LICENSE_KEY: ""
+  BBX_HOSTNAME: ""
+  LOGIN_TOKEN: ""
+  BBX_TEST_AGREEMENT: "false"
+schema:
+  LICENSE_KEY: password
+  BBX_HOSTNAME: str
+  LOGIN_TOKEN: password
+  BBX_TEST_AGREEMENT: list(false|true)
+environment:
+  BBX_TLS_MODE: external
+ports:
+  8886/tcp: 8886
+  8887/tcp: 8887
+  8888/tcp: 8888
+  8889/tcp: 8889
+ports_description:
+  8886/tcp: Audio backend
+  8887/tcp: Document backend
+  8888/tcp: BrowserBox backend
+  8889/tcp: DevTools backend
+webui: https://[HOST]:[PORT:8888]
+privileged:
+  - SYS_NICE
+map:
+  - type: data
+    path: /home/bbuser
