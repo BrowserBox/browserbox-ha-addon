@@ -1,6 +1,6 @@
 # BrowserBox configuration
 
-This experimental add-on has not yet been verified on Home Assistant OS. It runs the official BrowserBox image, version 21.1.2, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
+This experimental add-on was installed on Home Assistant OS AArch64 and tested with an invalid key. A licensed browser session and HTTPS proxy have not yet been verified. It runs the official BrowserBox image, version 21.1.2, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
 
 Before starting, configure an HTTPS reverse proxy for a hostname you control. The proxy must terminate TLS separately on ports 8886, 8887, 8888 and 8889 and forward each to the corresponding add-on backend port, preserving the Host header, WebSocket upgrades and public scheme. The backend ports are HTTP and must be reachable only from the proxy or a trusted network. If the proxy runs on the Home Assistant host, map the add-on backend to different host ports in Network so the proxy can listen on ports 8886-8889. Home Assistant ingress is not configured by this add-on.
 
