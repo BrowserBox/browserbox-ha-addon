@@ -6,4 +6,4 @@ Experimental: installation and the unlicensed startup path were tested on Home A
 2. Find **BrowserBox**, install it, and read its Documentation tab before configuring or starting it.
 3. Obtain an [evaluation or license](https://browserbox.io/go/cat-homeassistant?to=evaluate), configure the add-on and an HTTPS reverse proxy, then start it.
 
-The backend ports are plain HTTP. Do not expose them to untrusted networks; configure network isolation and HTTPS as described in the documentation. The Home Assistant Open Web UI button assumes Home Assistant is reached through the same hostname as BrowserBox and that port 8888 reaches the HTTPS proxy. Otherwise use the BrowserBox URL directly.
+The backend ports are plain HTTP. Do not expose them to untrusted networks; configure network isolation and HTTPS as described in the documentation. The Home Assistant Open Web UI button uses the Home Assistant hostname and the mapped backend port. It works only if that address reaches your HTTPS proxy. Otherwise use the BrowserBox login URL described in the documentation.
