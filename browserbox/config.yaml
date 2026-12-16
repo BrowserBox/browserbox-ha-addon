@@ -17,13 +17,13 @@ options:
   BBX_HOSTNAME: ""
   LOGIN_TOKEN: ""
   BBX_TEST_AGREEMENT: "false"
+  BBX_TLS_MODE: external
 schema:
   LICENSE_KEY: password
   BBX_HOSTNAME: str
   LOGIN_TOKEN: password
   BBX_TEST_AGREEMENT: list(false|true)
-environment:
-  BBX_TLS_MODE: external
+  BBX_TLS_MODE: list(external|provided)
 ports:
   8886/tcp: 8886
   8887/tcp: 8887
@@ -40,3 +40,6 @@ privileged:
 map:
   - type: data
     path: /home/bbuser
+  - type: ssl
+    path: /run/browserbox-certs
+    read_only: true
