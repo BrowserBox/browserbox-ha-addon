@@ -7,6 +7,7 @@ Experimental. Tested on 2026-12-17 on Home Assistant OS 18.4 (generic x86-64, Ho
 - On a new install with no earlier BrowserBox data, a 61-character host name with its own certificate showed a real web page from the first start.
 - After the add-on's container was killed with `docker kill` and started again from the Supervisor, the Supervisor made a new container with the same host name, and the viewer showed a real web page.
 - With `TLS mode` set to `external` and an empty `/ssl`, plain HTTP on port 8888 answered `200 OK`.
+- After updating from 21.1.6 to 21.1.7 from the same repository, the options were unchanged and the viewer showed a real web page; it showed one again after stopping and starting the add-on. After removing the add-on together with its data and installing 21.1.7 again, the viewer showed a real web page on the first start.
 
 Not tested: the Home Assistant screens (the tests used the same Supervisor calls the screens make), a certificate from the Let's Encrypt or Duck DNS add-ons, a proxy in front of the four ports, host names longer than 61 characters, a name resolved by real DNS, and AArch64. This repository uses the published BrowserBox image; it does not build an image. BrowserBox requires a license and HTTPS on four ports.
 

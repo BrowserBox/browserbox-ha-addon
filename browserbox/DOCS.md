@@ -1,6 +1,6 @@
 # BrowserBox configuration
 
-This experimental add-on runs the official BrowserBox image, version 21.1.6, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
+This experimental add-on runs the official BrowserBox image, version 21.1.7, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
 
 Before starting, choose one of two ways to get HTTPS. BrowserBox needs HTTPS on four ports (8886, 8887, 8888 and 8889).
 
@@ -41,6 +41,7 @@ What was tested (2026-12-16 and 2026-12-17, Home Assistant OS 18.4 generic x86-6
 - With no proxy: the line above run in the Terminal & SSH add-on made the two files in an empty `/ssl` (it installed `openssl`; run a second time it printed the STOP line). With `TLS mode` = `provided`, the login URL over HTTPS on port 8888 (host name mapped to the VM) showed a web page in the viewer after accepting the certificate warning, and again after restarting the add-on.
 - With `TLS mode` = `external` (default) and an empty `/ssl`, the add-on started and answered plain HTTP on port 8888. On 21.1.6 the answer was `HTTP/1.1 200 OK`.
 - On 21.1.6, on a new install with no earlier BrowserBox data, `TLS mode` = `provided` and a 61-character host name with its own certificate showed a web page in the viewer. After the container was killed with `docker kill` and the add-on was started again from the Supervisor, the new container had the same host name and the viewer showed a web page. I did not test host names longer than 61 characters.
+- After updating from 21.1.6 to 21.1.7 from the same repository, the options were unchanged and the viewer showed a web page. It showed one again after stopping and starting the add-on. After removing the add-on together with its data and installing 21.1.7 again, the viewer showed a web page on the first start.
 
 The tests used Supervisor's API, which the Home Assistant screens call, not the screens themselves.
 
