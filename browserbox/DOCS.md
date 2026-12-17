@@ -1,6 +1,6 @@
 # BrowserBox configuration
 
-This experimental add-on runs the official BrowserBox image, version 21.1.2, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
+This experimental add-on runs the official BrowserBox image, version 21.1.6, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
 
 Before starting, choose one of two ways to get HTTPS. BrowserBox needs HTTPS on four ports (8886, 8887, 8888 and 8889).
 

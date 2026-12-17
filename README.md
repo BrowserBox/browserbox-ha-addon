@@ -1,11 +1,12 @@
 # BrowserBox add-on for Home Assistant
 
-Experimental. Tested on 2026-12-16 on Home Assistant OS 18.4 (generic x86-64, Home Assistant 2026.12.2, Supervisor 2026.12.2) in a virtual machine, with a licensed BrowserBox 21.1.2 session:
+Experimental. Tested on 2026-12-17 on Home Assistant OS 18.4 (generic x86-64, Home Assistant 2026.12.2, Supervisor 2026.12.2) in a virtual machine, with a licensed BrowserBox session and `TLS mode` set to `provided` with a self-signed certificate in `/ssl` (see below):
 
-- With an HTTPS reverse proxy in front of the four ports: the viewer showed a real web page, also after an add-on restart.
-- With no proxy, using `TLS mode` set to `provided` and a self-signed certificate in `/ssl` (see below): the viewer showed a real web page at `https://HOSTNAME:8888` after accepting the browser's certificate warning, also after an add-on restart. With `TLS mode` left at `external` and an empty `/ssl`, the add-on started.
+- With version 21.1.2 installed, the viewer at `https://HOSTNAME:8888` showed a real web page after accepting the certificate warning.
+- After updating the add-on to 21.1.6 from the same repository, the options were still set, the viewer showed a real web page, and it showed one again after restarting the add-on.
+- A host name longer than 46 characters did not open a page in this run, so the 46-character limit below stays.
 
-Not tested: the Home Assistant screens (the tests used the same Supervisor calls the screens make), a certificate from the Let's Encrypt or Duck DNS add-ons (only their documentation was read), a proxy running on the Home Assistant host, a hostname other than a made-up test name, a name resolved by real DNS, and AArch64 with a key. This repository uses the published BrowserBox image; it does not build an image. BrowserBox requires a license and HTTPS on four ports.
+Not tested: the Home Assistant screens (the tests used the same Supervisor calls the screens make), a certificate from the Let's Encrypt or Duck DNS add-ons, a proxy in front of the four ports, `TLS mode` set to `external` with 21.1.6, a name resolved by real DNS, and AArch64. This repository uses the published BrowserBox image; it does not build an image. BrowserBox requires a license and HTTPS on four ports.
 
 1. In Home Assistant, open **Settings > Apps > Install app** (called **Add-ons > Add-on Store** in older versions), open the menu, select **Repositories**, and add `https://github.com/BrowserBox/browserbox-ha-addon`.
 2. Find **BrowserBox**, install it, and read its Documentation tab before configuring or starting it.
