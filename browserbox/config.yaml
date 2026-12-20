@@ -1,5 +1,5 @@
 name: BrowserBox
-version: "21.1.9"
+version: "21.1.10"
 slug: browserbox
 description: Self-hosted BrowserBox using your own license.
 url: https://github.com/BrowserBox/browserbox-ha-addon
