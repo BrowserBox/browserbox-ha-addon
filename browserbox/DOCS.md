@@ -1,6 +1,6 @@
 # BrowserBox configuration
 
-This experimental add-on runs the official BrowserBox image, version 21.1.7, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
+This experimental add-on runs the official BrowserBox image, version 21.1.9, on AMD64 and AArch64. A license is required: [request an evaluation or obtain a license](https://browserbox.io/go/cat-homeassistant?to=evaluate).
 
 Before starting, choose one of two ways to get HTTPS. BrowserBox needs HTTPS on four ports (8886, 8887, 8888 and 8889).
 
@@ -45,4 +45,4 @@ What was tested (2026-12-16 and 2026-12-17, Home Assistant OS 18.4 generic x86-6
 
 The tests used Supervisor's API, which the Home Assistant screens call, not the screens themselves.
 
-Not tested: certificates from the Let's Encrypt or Duck DNS add-ons (documentation read only), a proxy on the Home Assistant host, a real DNS name, host names longer than 61 characters, `external` mode behind a proxy after the `TLS mode` option was added, shared-memory size under heavy use, data across add-on upgrades, AArch64 with a license, and every browser feature.
+Not tested: version 21.1.9 on a live Home Assistant host (updated from 21.1.7 before the 2026-12-25 07:52:13 UTC cutoff for versions below 21.1.9; configuration YAML validated only), certificates from the Let's Encrypt or Duck DNS add-ons (documentation read only), a proxy on the Home Assistant host, a real DNS name, host names longer than 61 characters, `external` mode behind a proxy after the `TLS mode` option was added, shared-memory size under heavy use, data across add-on upgrades, AArch64 with a license, and every browser feature.
